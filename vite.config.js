@@ -12,6 +12,7 @@ const publicAssets = [
   "basic.js",
   "logo.png",
   "MEandMom.jpg",
+  "qahwah-latte-art.jpg",
   "315bench-poster.jpg",
   "315bench.mp4",
   "projects",

@@ -1,223 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charSet="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<link rel="preload" href="/classic/_next/static/media/46bdd75a3ff56824-s.p.woff2" as="font" crossorigin="" type="font/woff2"/>
-<link rel="preload" href="/classic/_next/static/media/4b9bb515ce6d026f-s.p.woff2" as="font" crossorigin="" type="font/woff2"/>
-<link rel="preload" href="/classic/_next/static/media/5611c55482296524-s.p.woff2" as="font" crossorigin="" type="font/woff2"/>
-<link rel="preload" href="/classic/_next/static/media/6ba5f591ae6c56f6-s.p.woff2" as="font" crossorigin="" type="font/woff2"/>
-<link rel="preload" href="/classic/_next/static/media/af4bf8399d1aacdf-s.p.woff2" as="font" crossorigin="" type="font/woff2"/>
-<link rel="preload" as="image" href="/MEandMom.jpg"/>
-<link rel="stylesheet" href="/classic/_next/static/css/c828f61a7746bd38.css" data-precedence="next"/>
-<meta name="next-size-adjust" content=""/>
-<meta name="theme-color" content="#101213"/>
-<title>Ayush Kunjadia</title>
-<meta name="description" content="Software engineer who builds cozy, collaborative, well-crafted web things."/>
-<link rel="shortcut icon" href="/logo.png"/>
-<link rel="icon" href="/logo.png"/>
-<link rel="apple-touch-icon" href="/logo.png"/>
-<link rel="stylesheet" href="/basic.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayush Kunjadia</title>
+  <meta name="description" content="Ayush Kunjadia studies computer engineering at Michigan and co-founded Ether Autonomy. Work, projects, and contact information.">
+  <link rel="icon" href="/logo.png">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0 auto;
+      max-width: 610px;
+      padding: clamp(56px, 10vh, 112px) clamp(20px, 5vw, 32px) 64px;
+      background: #faf9f6;
+      color: #33322f;
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      letter-spacing: -.012em;
+    }
+    header { display: flex; align-items: center; gap: 15px }
+    img { border-radius: 6px; object-fit: cover }
+    h1 { margin: 0; color: #191916; font-size: 23px; line-height: 1.3; letter-spacing: -.04em }
+    address, h2 { color: #6b6963; font: normal 13px/1.5 ui-monospace, "SFMono-Regular", Consolas, monospace }
+    address { margin-top: 4px }
+    h2 { margin: 0 0 14px; text-transform: uppercase; font-size: 12px; letter-spacing: .09em }
+    section, footer { margin-top: 36px }
+    p { margin: 0 0 14px }
+    a { color: #23221f; text-decoration-color: #bcb9b1; text-underline-offset: 3px }
+    a:hover, a:focus-visible { color: #864019; text-decoration-color: currentColor }
+    ul { padding: 0; list-style: none; margin: 0 }
+    li { margin-top: 10px; color: #605e59 }
+    footer a { display: inline-block; margin-right: 16px }
+    @media (max-width: 370px) {
+      header { gap: 10px }
+      address { font-size: 11px }
+    }
+  </style>
 </head>
-<body class="__variable_271724 __variable_043361 __variable_fa71a6 antialiased">
-<div hidden="">
-<!--$-->
-<!--/$-->
-</div>
-<div class="relative min-h-screen overflow-x-hidden bg-bg-base text-ink">
-<div class="warm-glow" aria-hidden="true">
-<span class="background-waves"></span>
-</div>
-<div class="paper-grain" aria-hidden="true">
-</div>
-<nav class="side-nav" aria-label="Main navigation">
-<a href="/#experience" aria-label="Experience">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a23 23 0 0 0 18 0M12 11v4"/></svg>
-<span class="nav-label" aria-hidden="true">Experience</span>
-</a>
-<a href="/#education" aria-label="Education" class="education-nav">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/></svg>
-<span class="nav-label" aria-hidden="true">Education</span>
-</a>
-<a href="https://github.com/atkunja" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.09c-3.12.68-3.78-1.33-3.78-1.33-.51-1.29-1.25-1.63-1.25-1.63-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.54 0-1.22.44-2.22 1.15-3-.12-.29-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.67.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.26-5.12 5.53.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
-<span class="nav-label" aria-hidden="true">GitHub</span>
-</a>
-<a href="https://www.linkedin.com/in/ayushkunjadia/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.75H4.97V9.2h2.96ZM6.45 7.9a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44ZM19.03 18.75h-2.96V14.1c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.77V9.2h2.84v1.31h.04c.4-.75 1.36-1.55 2.8-1.55 2.99 0 3.54 1.97 3.54 4.53Z"/></svg>
-<span class="nav-label" aria-hidden="true">LinkedIn</span>
-</a>
-</nav>
-<main class="mx-auto w-full max-w-5xl px-5 sm:px-6">
-<section class="grid items-center gap-10 pb-10 pt-12 md:grid-cols-[1.15fr_0.85fr] md:pt-16">
-<div>
-<p class="font-hand text-2xl text-honey">hey there —</p>
-<h1 class="mt-1 font-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">hi, i&#x27;m Ayush<!-- --> <span class="whitespace-nowrap font-hand text-3xl text-ink-faint">(ah-yoosh)</span>
-</h1>
-</div>
-<div class="flex justify-center md:justify-end">
-<figure data-tilt="true" style="--tilt:2.5deg" class="polaroid relative [transform:rotate(var(--tilt))] transition-transform duration-300 ease-out motion-safe:hover:[transform:rotate(0deg)_translateY(-6px)] w-[min(15rem,72vw)] sm:w-64">
-<span aria-hidden="true" class="tape block absolute -top-3 left-1/2 z-10 h-5 w-24 -translate-x-1/2" style="transform:rotate(-3deg)">
-</span>
-<div class="relative w-full overflow-hidden rounded-[6px] bg-black/10" style="aspect-ratio:4/5">
-<img alt="Ayush and his mom" decoding="async" data-nimg="fill" class="object-cover" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/MEandMom.jpg"/>
-</div>
-<figcaption class="mt-2 px-1 text-center font-hand text-lg leading-none text-polaroid-ink">me &amp; mom</figcaption>
-</figure>
-</div>
-</section>
-<section id="snapshots" class="pb-16 pt-4">
-<p class="mb-8 text-center font-hand text-2xl text-ink-faint">a few snapshots ✿</p>
-<div class="flex flex-wrap items-start justify-center gap-x-10 gap-y-8">
-<div class="reveal-up  ">
-<figure data-tilt="true" style="--tilt:-2deg" class="polaroid relative [transform:rotate(var(--tilt))] transition-transform duration-300 ease-out motion-safe:hover:[transform:rotate(0deg)_translateY(-6px)] w-[min(13rem,72vw)] sm:w-56">
-<span aria-hidden="true" class="tape block absolute -left-3 -top-2 z-10 h-4 w-14" style="transform:rotate(-34deg)">
-</span>
-<span aria-hidden="true" class="tape block absolute -right-3 -top-2 z-10 h-4 w-14" style="transform:rotate(34deg)">
-</span>
-<div class="relative w-full overflow-hidden rounded-[6px] bg-black/10" style="aspect-ratio:4/5">
-<video src="/315bench.mp4" poster="/315bench-poster.jpg" loop="" muted="" playsInline="" disablePictureInPicture="" preload="metadata" aria-label="Bench pressing 315 pounds" class="absolute inset-0 h-full w-full object-cover">
-</video>
-</div>
-<figcaption class="mt-2 px-1 text-center font-hand text-lg leading-none text-polaroid-ink">315 bench</figcaption>
-</figure>
-</div>
-<div class="reveal-up  " style="transition-delay:140ms">
-<figure data-tilt="true" style="--tilt:1.5deg" class="polaroid relative [transform:rotate(var(--tilt))] transition-transform duration-300 ease-out motion-safe:hover:[transform:rotate(0deg)_translateY(-6px)] w-[min(16rem,72vw)] sm:w-72">
-<span aria-hidden="true" class="tape block absolute -left-3 -top-2 z-10 h-4 w-14" style="transform:rotate(-34deg)">
-</span>
-<span aria-hidden="true" class="tape block absolute -right-3 -top-2 z-10 h-4 w-14" style="transform:rotate(34deg)">
-</span>
-<div class="relative w-full overflow-hidden rounded-[6px] bg-black/10" style="aspect-ratio:4/3">
-<img alt="2x all-state wrestler" loading="lazy" decoding="async" data-nimg="fill" class="object-cover" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/projects/wrestling.png"/>
-</div>
-<figcaption class="mt-2 px-1 text-center font-hand text-lg leading-none text-polaroid-ink">2x all-state</figcaption>
-</figure>
-</div>
-<div class="reveal-up qahwah-snapshot" id="qahwah-photo">
-<figure data-tilt="true" style="--tilt:-1.5deg" class="polaroid relative qahwah-polaroid">
-<span aria-hidden="true" class="tape block absolute -top-3 left-1/2 z-10 h-5 w-24 -translate-x-1/2" style="transform:rotate(3deg)"></span>
-<div class="relative w-full overflow-hidden rounded-[6px] bg-black/10" style="aspect-ratio:4/5">
-<img alt="Swan latte art in a red cup at Qahwah House" loading="lazy" decoding="async" width="788" height="1400" class="qahwah-photo" src="/qahwah-latte-art.jpg">
-</div>
-<figcaption class="mt-2 px-1 text-center font-hand text-lg leading-none text-polaroid-ink">latte art</figcaption>
-</figure>
-
-</div>
-</div>
-</section>
-<section id="experience" class="pb-16">
-<h2 class="experience-title">my experiences</h2>
-<ul class="experience-list">
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/marshall-wace.png" alt="Marshall Wace logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://www.mwam.com/" target="_blank" rel="noopener noreferrer">Marshall Wace</a></h3>
-<p class="experience-role">Quantitative Developer Intern</p>
-<p class="incoming-status">Incoming · June 2027</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/oceanus.svg" alt="Oceanus Marine Technologies logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://www.oceanustechnologies.com/" target="_blank" rel="noopener noreferrer">Oceanus Marine Technologies</a></h3>
-<p class="experience-role">Software Engineer Intern</p>
-<p class="incoming-status">Incoming · January 2027</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/ether-autonomy.svg" alt="Ether Autonomy logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://www.etherautonomy.com/" target="_blank" rel="noopener noreferrer">Ether Autonomy, Inc.</a></h3>
-<p class="experience-role">Co-Founder</p>
-<p class="experience-date">August 2026 – Present</p>
-<p class="experience-description">Infrastructure for drones.</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/barracuda-mark.svg" alt="Barracuda Networks logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://www.barracuda.com" target="_blank" rel="noopener noreferrer">Barracuda Networks</a></h3>
-<p class="experience-role">Software Engineer Intern</p>
-<p class="experience-date">June 2026 – August 2026</p>
-<p class="experience-description">Saved $12K a month on infrastructure costs.</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/taurine-innovations.jpg" alt="Taurine Innovations logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://profilebump.com/" target="_blank" rel="noopener noreferrer">Taurine Innovations, LLC</a></h3>
-<p class="experience-role">Operator</p>
-<p class="experience-date">April 2026 – Present</p>
-<p class="experience-description">Bootstrapping my rent.</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/loshi-technologies.jpg" alt="Loshi Technologies logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://loshitech.com" target="_blank" rel="noopener noreferrer">Loshi Technologies, LLC</a></h3>
-<p class="experience-role">Software Engineer Intern</p>
-<p class="experience-date">June 2025 – August 2025</p>
-<p class="experience-description">Learned how to code.</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/qahwah-house.png" alt="Qahwah House logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a id="qahwah-experience" href="https://qahwahhouse.com/" target="_blank" rel="noopener noreferrer">Qahwah House</a></h3>
-<p class="experience-role">Barista</p>
-<p class="experience-date">September 2024 – June 2025</p>
-<p class="experience-description">Learned latte art and how to manage 50-hour workweeks in high school.</p>
-</div>
-</li>
-<li class="experience-row">
-<div class="company-logo">
-<img src="/arena/companies/five-guys.svg" alt="Five Guys logo" loading="lazy">
-</div>
-<div class="experience-detail">
-<h3><a href="https://www.fiveguys.com/" target="_blank" rel="noopener noreferrer">Five Guys</a></h3>
-<p class="experience-role">Crew Member</p>
-<p class="experience-date">September 2023 – June 2024</p>
-<p class="experience-description">Aching feet and fryer-oil burns.</p>
-</div>
-</li>
-</ul>
-</section>
-<section id="education" class="education-section" aria-labelledby="education-title">
-<h2 id="education-title" class="experience-title">education</h2>
-<article class="education-row">
-<div class="education-logo">
-<img src="/arena/companies/michigan.svg" alt="University of Michigan Block M logo" width="140" height="140" loading="lazy">
-</div>
-<div class="education-heading">
-<h3><a href="https://umich.edu/" target="_blank" rel="noopener noreferrer">University of Michigan, Ann Arbor</a></h3>
-<p>Bachelor of Science in Engineering in Computer Engineering</p>
-</div>
-<div class="education-coursework">
-<p>Calculus I, Calculus II, Calculus III, Linear Algebra, Differential Equations, Discrete Mathematics, Data Structures and Algorithms, Circuits, Signals and Systems, Logic Design, Physics: Mechanics, Physics: Electricity and Magnetism, General Chemistry I, General Chemistry II, and Physical Chemistry.</p>
-</div>
-</article>
-</section>
-<svg class="experience-photo-arrow" aria-hidden="true" focusable="false"><defs><marker id="latte-arrowhead" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M2 2L10 6L2 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><path class="latte-connector" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" marker-end="url(#latte-arrowhead)"/></svg>
-</main>
-</div>
-<!--$-->
-<!--/$-->
-<script src="/basic.js" defer>
-</script>
+<body>
+  <header>
+    <a href="/MEandMom.jpg"><img src="/MEandMom.jpg" alt="Me and my mom" width="60" height="60" style="display:block"></a>
+    <div>
+      <h1>Ayush Kunjadia</h1>
+      <address>Ann Arbor, MI<span id="clock"></span></address>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>About</h2>
+      <p id="education">I study computer engineering at the <a href="https://umich.edu/">University of Michigan</a>. I co-founded <a href="https://www.etherautonomy.com/">Ether Autonomy</a>, where we build infrastructure for drones.</p>
+      <p>I was a <a href="/projects/wrestling.png">two-time all-state wrestler</a>. These days I’m working on my <a href="/315bench.mp4">bench press</a> and keeping up the <a href="/qahwah-latte-art.jpg">latte art</a> I learned working at Qahwah House.</p>
+    </section>
+    <section id="experience">
+      <h2>Work</h2>
+      <p>At <a href="https://www.barracuda.com/">Barracuda Networks</a>, I cut infrastructure costs by $12,000 a month. Before that, I interned at <a href="https://loshitech.com/">Loshi Technologies</a>.</p>
+      <p>Next up, I’ll join <a href="https://www.oceanustechnologies.com/">Oceanus Marine Technologies</a> as a software engineering intern in January 2027 and <a href="https://www.mwam.com/">Marshall Wace</a> as a quantitative developer intern in June 2027.</p>
+    </section>
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="https://github.com/atkunja/cuda_force">CudaForge</a>, a runtime for fine-tuning and serving language models using CUDA kernels I wrote from scratch.</li>
+        <li><a href="https://github.com/atkunja/duet">Duet</a>, a desktop app that lets Codex and Claude Code work together in a separate Git worktree.</li>
+        <li><a href="/classic/projects/">All projects</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Links</h2>
+    <a href="https://github.com/atkunja">GitHub</a>
+    <a href="https://www.linkedin.com/in/ayushkunjadia/">LinkedIn</a>
+    <a href="mailto:ayushkun@umich.edu">Email</a>
+  </footer>
+  <script>
+    const localTime = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Detroit', hour: 'numeric', minute: '2-digit'
+    })
+    function showTime() {
+      document.getElementById('clock').textContent = ' · ' + localTime.format(new Date()) + ' ET'
+    }
+    showTime()
+    setInterval(showTime, 10000)
+  </script>
 </body>
 </html>

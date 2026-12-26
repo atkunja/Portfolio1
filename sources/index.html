@@ -4,7 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ayush Kunjadia</title>
-  <style>html { background: white }</style>
+  <meta name="description" content="I study computer engineering at Michigan and build lithium-polymer batteries for unmanned aircraft at Ether Autonomy.">
+  <link rel="preload" href="/arena/fonts/dm-sans.ttf" as="font" type="font/ttf" crossorigin>
+  <style>
+    @font-face {
+      font-family: 'DM Sans';
+      src: url('/arena/fonts/dm-sans.ttf') format('truetype');
+      font-display: swap;
+    }
+    body {
+      margin: auto;
+      max-width: 34rem;
+      padding: clamp(52px, 10vh, 108px) clamp(18px, 4.7vw, 40px) 72px;
+      background: #f8f7f4;
+      color: #353430;
+      font: clamp(1rem, .95rem + .2vw, 1.1rem)/1.52 'DM Sans', system-ui, sans-serif;
+      letter-spacing: -.018em;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font: 650 1.4em/1.25 system-ui, sans-serif;
+      letter-spacing: -.045em;
+      color: #161513;
+    }
+    .location, h2 {
+      color: #6b6963;
+      font: .82em/1.5 ui-monospace, 'SFMono-Regular', Consolas, monospace;
+      letter-spacing: -.02em;
+    }
+    section, footer { margin-top: 2.5em }
+    header + section { margin-top: 3.6em }
+    h2 {
+      margin: 0 0 1.15em;
+      font-size: .75em;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+    p { margin: 0; text-wrap: pretty }
+    p + p { margin-top: .9em }
+    ul { margin: 0; padding: 0; list-style: none; color: #686660 }
+    li + li { margin-top: .55em }
+    a {
+      color: #302f2c;
+      text-decoration: underline 1px #c5c2ba;
+      text-underline-offset: .18em;
+    }
+    a:hover, a:focus-visible { color: #111; text-decoration-color: currentColor }
+    nav { display: flex; gap: 1.15em; flex-wrap: wrap }
+  </style>
 </head>
-<body></body>
+<body>
+  <main>
+    <header>
+      <h1>Ayush Kunjadia</h1>
+      <p class="location">Ann Arbor, MI<span id="clock"></span></p>
+    </header>
+    <section>
+      <h2>About</h2>
+      <p>I’m in my second year at the University of Michigan studying computer engineering. I’m also part of <a href="https://v1michigan.com/">V1</a>, Michigan’s student startup community.</p>
+      <p>I work part-time at <a href="https://www.oceanustechnologies.com/">Oceanus Marine Technologies</a> while growing my startup, <a href="https://www.etherautonomy.com/">Ether Autonomy</a>. We build lithium-polymer batteries for unmanned aircraft systems (UAS).</p>
+      <p>I previously worked at <a href="https://www.barracuda.com/">Barracuda Networks</a>. This summer, I’ll join <a href="https://www.mwam.com/">Marshall Wace</a> as a quantitative developer intern.</p>
+      <p>Before college, I was a two-time all-state wrestler.</p>
+    </section>
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="https://verdeluxecleaning.com/">Verde Luxe</a>, a residential cleaning business doing $40K in monthly recurring revenue.</li>
+        <li><a href="https://github.com/atkunja/cuda_force">CudaForge</a>, an LLM fine-tuning and inference runtime built from scratch in CUDA.</li>
+      </ul>
+    </section>
+    <footer>
+      <h2 id="links">Links</h2>
+      <nav aria-labelledby="links">
+        <a href="https://x.com/ayush_kunjadia">X</a>
+        <a href="https://github.com/atkunja">GitHub</a>
+        <a href="https://www.linkedin.com/in/ayushkunjadia/">LinkedIn</a>
+        <a href="mailto:ayushkun@umich.edu">Email</a>
+      </nav>
+    </footer>
+  </main>
+  <script>
+    const formatter = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Detroit', hour: 'numeric', minute: '2-digit'
+    })
+    function updateClock() {
+      document.getElementById('clock').textContent = ' · ' + formatter.format(new Date()) + ' ET'
+      setTimeout(updateClock, 60000 - Date.now() % 60000)
+    }
+    updateClock()
+  </script>
+</body>
 </html>

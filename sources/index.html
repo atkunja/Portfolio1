@@ -21,6 +21,17 @@
       font: clamp(1rem, .95rem + .2vw, 1.1rem)/1.52 'DM Sans', system-ui, sans-serif;
       letter-spacing: -.018em;
     }
+    .photos { display: flex; gap: 9px; margin-bottom: 20px }
+    .photos a:last-child img { object-position: center 12% }
+    .photos img {
+      display: block;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .photos img { transition: transform .18s ease }
+      .photos a:is(:hover, :focus-visible) img { transform: translateY(-3px) }
+    }
     h1 {
       margin: 0 0 8px;
       font: 650 1.4em/1.25 system-ui, sans-serif;
@@ -56,6 +67,11 @@
 <body>
   <main>
     <header>
+      <div class="photos">
+        <a href="/MEandMom.jpg"><img src="/MEandMom.jpg" width="62" height="62" alt="Me and my mom"></a>
+        <a href="/projects/wrestling.png"><img src="/projects/wrestling.png" width="62" height="62" alt="Wrestling match"></a>
+        <a href="/315bench.mp4"><img src="/315bench-poster.jpg" width="62" height="62" alt="Watch my 315 lb bench press"></a>
+      </div>
       <h1>Ayush Kunjadia</h1>
       <p class="location">Los Angeles, CA<span id="clock"></span></p>
     </header>

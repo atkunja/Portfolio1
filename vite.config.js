@@ -8,6 +8,8 @@ const projectRoot = dirname(fileURLToPath(import.meta.url));
 const publicAssets = [
   "classic",
   "arena/companies",
+  "arena/fonts/dm-sans.ttf",
+  "arena/fonts/DMSans-LICENSE.txt",
   "basic.css",
   "basic.js",
   "logo.png",

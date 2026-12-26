@@ -57,7 +57,7 @@
   <main>
     <header>
       <h1>Ayush Kunjadia</h1>
-      <p class="location">Ann Arbor, MI<span id="clock"></span></p>
+      <p class="location">Los Angeles, CA<span id="clock"></span></p>
     </header>
     <section>
       <h2>About</h2>
@@ -85,10 +85,10 @@
   </main>
   <script>
     const formatter = new Intl.DateTimeFormat('en-US', {
-      timeZone: 'America/Detroit', hour: 'numeric', minute: '2-digit'
+      timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit'
     })
     function updateClock() {
-      document.getElementById('clock').textContent = ' · ' + formatter.format(new Date()) + ' ET'
+      document.getElementById('clock').textContent = ' · ' + formatter.format(new Date()) + ' PT'
       setTimeout(updateClock, 60000 - Date.now() % 60000)
     }
     updateClock()
